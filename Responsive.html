@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width-device-width, initial-scale=1.0">
+    <style>
+          h2 {
+            text-align: center;
+          }  
+          body {
+            front-family:Arial,same-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: red;
+            color: white;
+          }
+          .container {
+            display: flex;
+            gap: 20px;
+          }
+          .box {
+            flex: 1;
+            padding: 40px;
+            border: 5px solid white;
+            background-color: blue;
+            text-align: center;
+            front: size 20px;
+          }
+          /* Max -width:Mobile */
+          @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+            .box {
+                background-color: lightgreen;
+            }
+            
+          }
+          /* Min-width for the large screens */
+          /* @media (max-width: 800px) {
+          .box {
+          background-color:greenyellow;
+          }
+          }*/
+        </style>
+    </head>
+    <body>
+         <h2>Responsive Wed Design concept</h2>
+         <div class="container">
+        <div class="box">India</div>                                                
+        <div class="box">America</div>
+        <div class="box">US</div>
+        <div class="box">UK</div>
+        <div class="box">pak</div>
+        <div class="box">Canada</div>
+        <div class="box">Sri Lanka</div>
+         </div>
+    </body>
+    
+</html>
